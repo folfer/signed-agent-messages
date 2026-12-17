@@ -1,0 +1,29 @@
+{
+  "name": "signed-agent-messages",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "demo": "tsx --disable-warning=ExperimentalWarning src/demo.ts",
+    "verify-log": "tsx --disable-warning=ExperimentalWarning src/verify-cli.ts",
+    "bench": "tsx --disable-warning=ExperimentalWarning src/bench.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@noble/post-quantum": "0.8.0",
+    "@types/node": "^24.19.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@10.32.1"
+}
